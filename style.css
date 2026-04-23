@@ -1,0 +1,210 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BASE */
+body {
+  font-family: system-ui, Arial, sans-serif;
+  background: linear-gradient(135deg, #0f172a, #111827);
+  color: #e5e7eb;
+  line-height: 1.6;
+}
+
+/* CONTAINER */
+.container {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 30px;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 14px;
+  backdrop-filter: blur(6px);
+}
+
+/* HEADER */
+header {
+  background: #020617;
+  border-bottom: 1px solid #1e293b;
+  padding: 20px 0;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  font-size: 1.8rem;
+}
+
+header p {
+  color: #94a3b8;
+  font-size: 0.9rem;
+}
+
+/* NAV */
+nav a {
+  margin-left: 15px;
+  text-decoration: none;
+  color: #e5e7eb;
+  font-weight: 500;
+  position: relative;
+}
+
+nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0;
+  height: 2px;
+  background: #38bdf8;
+  transition: 0.3s;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+nav a:hover {
+  color: #38bdf8;
+}
+
+/* TITULOS */
+h2 {
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+}
+
+/* BOX (SOBRE E CONTATO) */
+.box {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+/* LISTAS */
+ul {
+  list-style: none;
+  margin-top: 10px;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* CARDS PROJETOS */
+.card {
+  background: #1e293b;
+  border-radius: 14px;
+  overflow: hidden;
+  transition: 0.3s;
+  box-shadow: 0 0 0 transparent;
+}
+
+.card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+/* CONTEÚDO DO CARD */
+.card-content {
+  padding: 15px;
+}
+
+.card-content h3 {
+  margin-bottom: 8px;
+}
+
+.card-content p {
+  font-size: 0.9rem;
+  color: #cbd5e1;
+}
+
+/* BOTÃO LINK */
+.card-content a {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px;
+  width: 100%;
+  text-align: center;
+  background: #38bdf8;
+  color: #0f172a;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.card-content a:hover {
+  background: #0ea5e9;
+}
+
+/* HOVER CARD */
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+/* CONHECIMENTOS */
+.card-simple {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 12px;
+  transition: 0.3s;
+  border-left: 4px solid #38bdf8;
+}
+
+.card-simple:hover {
+  transform: translateX(5px);
+}
+
+.card-simple h3 {
+  margin-bottom: 10px;
+}
+
+/* CONTATO */
+.social a {
+  display: inline-block;
+  margin-top: 10px;
+  color: #38bdf8;
+  text-decoration: none;
+}
+
+.social a:hover {
+  text-decoration: underline;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #020617;
+  margin-top: 30px;
+  border-top: 1px solid #1e293b;
+}
+
+/* RESPONSIVO */
+@media (max-width: 700px) {
+  .header-content {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  nav {
+    margin-top: 10px;
+  }
+}
